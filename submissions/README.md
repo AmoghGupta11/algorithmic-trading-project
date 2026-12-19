@@ -1,9 +1,10 @@
 # Student submissions
 
-1. Open the assignment notebook in Google Colab and complete your own copy.
-2. Run all cells and save the notebook with its outputs.
-3. Create a branch in this repository named `submission/<roll-number>` if you have write access.
-4. Add your notebook at `submissions/<roll-number>/assignment1/Assignment1_AlgorithmicTrading.ipynb`.
-5. Open a pull request to the main branch. Use your name and roll number in the title.
+1. Complete the assignment in Colab or VS Code and save all outputs.
+2. Fork [the project repository](https://github.com/Arushj876/algorithmic-trading-project) to your GitHub account.
+3. In your fork, create a branch named `submission/RollNo`.
+4. Upload your notebook to `submissions/RollNo/assignment1/Name_RollNo_Ass1.ipynb` on that branch.
+5. Open a pull request to `Arushj876/algorithmic-trading-project`, base branch `main`.
+6. Title it `Assignment 1 - Name - RollNo` and share the pull request link with the mentor.
 
-If you have read-only access, ask the mentor for access or share your completed notebook through the class submission channel.
+All pull requests and files are public. Contact the mentor privately if you need a private submission method.
