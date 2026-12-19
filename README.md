@@ -1,14 +1,13 @@
 # Algorithmic Trading Project
 
-This repository holds project materials and student submissions.
+Project materials and student submissions.
 
-## Materials
+## Assignments
 
 - [Assignment 1](assignments/Assignment1_AlgorithmicTrading.ipynb)
 
-## Submissions
+## Submit your work
 
-Each student submits completed work under `submissions/<roll-number>/assignment1/`.
-Include the completed notebook with outputs and charts. Follow the instructions in [submissions](submissions/README.md).
+Fork this repository, add your completed notebook under `submissions/<roll-number>/assignment1/`, and open a pull request to this repository. See [submission instructions](submissions/README.md).
 
-Mentors can add further assignments under `assignments/`.
+Pull requests and submitted files are public. Include only information you are comfortable sharing publicly.
